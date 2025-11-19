@@ -1,6 +1,6 @@
-# Packing Trial (safe/demo)
+# Order Optimizer
 
-This repository is a trial/demo version of a packing optimization + recommendation system.
+This repository is a demo repo of a packing optimization + recommendation system.
 Sensitive details (product dimensions, API keys) are intentionally omitted.
 
 To run:
